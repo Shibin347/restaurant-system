@@ -1,0 +1,13 @@
+name,price,category,available
+Chicken Biryani,12.50,Main,True
+Garlic Naan,3.50,Starter,True
+Mango Lassi,4.00,Drink,True
+Gulab Jamun,5.00,Dessert,False
+Halumi,6.00,Starter,True
+Beer,7.00,Drink,True
+Doner Kebab,8.50,Main,True
+Lemon Curd,4.50,Dessert,True
+Brownie,5.50,Dessert,True
+Kitchen Burger,9.00,Main,True
+Katsu Burger,10.00,Main,True
+Amzing Orzo,11.00,Main,True
