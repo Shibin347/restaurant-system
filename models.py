@@ -72,3 +72,19 @@ class Order:
     def __str__(self):
         """Return a string representation of the order."""
         return f"Order for Table {self.table_number}: {len(self.items)} items, Total: €{self.calculate_total():.2f}, Status: {self.status}"
+
+class Bill:
+        """A class representing a bill for an order."""
+        def __init__(self, order):
+            self.order = order
+            self.total_amount = order.calculate_total()
+            self.paid = False
+
+        def mark_as_paid(self):
+            """Mark the bill as paid."""
+            self.paid = True
+
+        def __str__(self):
+            """Return a string representation of the bill."""
+            status = "Paid" if self.paid else "Unpaid"
+            return f"Bill for Table {self.order.table_number}: Total: €{self.total_amount:.2f}, Status: {status}"
