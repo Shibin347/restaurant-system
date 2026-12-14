@@ -38,6 +38,8 @@ def main():
                     print(f"Item '{item_name}' not found in the menu.")
             restaurant.add_order(order)
             print(f"Order for table {table_number} placed successfully.")
+            bill = Bill(order)
+            print(bill)
         elif choice == "3":
             restaurant.display_orders()
             
